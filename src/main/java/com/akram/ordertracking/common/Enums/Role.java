@@ -1,4 +1,4 @@
-package com.akram.ordertracking.user.Enums;
+package com.akram.ordertracking.common.Enums;
 
 public enum Role {
     CUSTOMER,
